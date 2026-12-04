@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.env
+lectures/
+data/
+index_*/
+results/
+notes/
+.pytest_cache/
+*.tmp
+fixtures/synthetic/index_*/
+history/
+.venv/
+.leap/
+web/node_modules/

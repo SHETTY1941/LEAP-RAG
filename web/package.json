@@ -1,0 +1,25 @@
+{
+  "name": "leap-rag-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LEAP-RAG chat - the React interface (served by ../server.py)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "katex": "^0.16.22",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "react-markdown": "10.1.0",
+    "rehype-katex": "^7.0.1",
+    "remark-gfm": "4.0.1",
+    "remark-math": "^6.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "5.0.2",
+    "vite": "7.1.5"
+  }
+}

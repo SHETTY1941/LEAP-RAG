@@ -1,0 +1,254 @@
+% ============================================================
+%  Lecture RAG - bibliography
+%
+%  VERIFY EVERY ENTRY BEFORE SUBMITTING.
+%  Entries marked [VERIFIED] were checked against the publisher
+%  or ISCA/ACL archive directly. The rest are well-known papers
+%  cited from memory - the work exists, but page numbers and
+%  volume details may be slightly off. Look each one up on
+%  Google Scholar, click "Cite", and copy the BibTeX from there.
+%
+%  A wrong citation in a report is worse than a missing one.
+% ============================================================
+
+
+% ---------- THE PAPER YOU MUST CITE ----------
+% Your project reimplements this. Not citing it is the single
+% biggest risk in your report.  [VERIFIED - DOI checked]
+
+@inproceedings{hemmat2025adaptive,
+  title     = {Adaptive Chunking for VideoRAG Pipelines with a Newly
+               Gathered Bilingual Educational Dataset},
+  author    = {Hemmat, Alireza and Vadaei, Kimia and Shirian, Mohammad and
+               Heydari, Mohammad Hossein and Fatemi, Afsaneh},
+  booktitle = {29th International Computer Conference, Computer Society of
+               Iran (CSICC)},
+  pages     = {1--7},
+  year      = {2025},
+  doi       = {10.1109/CSICC65765.2025.10967455},
+  note      = {Dataset: EduViQA. Code: github.com/PrismaticLab/Video-RAC}
+}
+
+
+% ---------- FOUNDATIONS OF RAG ----------
+
+@inproceedings{lewis2020rag,
+  title     = {Retrieval-Augmented Generation for Knowledge-Intensive
+               {NLP} Tasks},
+  author    = {Lewis, Patrick and Perez, Ethan and Piktus, Aleksandra and
+               Petroni, Fabio and Karpukhin, Vladimir and Goyal, Naman and
+               K{\"u}ttler, Heinrich and Lewis, Mike and Yih, Wen-tau and
+               Rockt{\"a}schel, Tim and Riedel, Sebastian and Kiela, Douwe},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2020},
+  note      = {The original RAG paper. Cite in your introduction.}
+}
+
+@article{gao2023ragsurvey,
+  title   = {Retrieval-Augmented Generation for Large Language Models:
+             A Survey},
+  author  = {Gao, Yunfan and Xiong, Yun and Gao, Xinyu and Jia, Kangxiang and
+             Pan, Jinliu and Bi, Yuxi and Dai, Yi and Sun, Jiawei and
+             Wang, Haofen},
+  journal = {arXiv preprint arXiv:2312.10997},
+  year    = {2023},
+  note    = {Good single source for your literature review chapter.}
+}
+
+
+% ---------- VIDEO AND LECTURE RAG ----------
+
+@inproceedings{jeong2025videorag,
+  title     = {{VideoRAG}: Retrieval-Augmented Generation over Video Corpus},
+  author    = {Jeong, Soyeong and Kim, Kangsan and Baek, Jinheon and
+               Hwang, Sung Ju},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL},
+  year      = {2025}
+}
+
+
+% ---------- RETRIEVAL ----------
+
+@inproceedings{karpukhin2020dpr,
+  title     = {Dense Passage Retrieval for Open-Domain Question Answering},
+  author    = {Karpukhin, Vladimir and O{\u{g}}uz, Barlas and Min, Sewon and
+               Lewis, Patrick and Wu, Ledell and Edunov, Sergey and
+               Chen, Danqi and Yih, Wen-tau},
+  booktitle = {Proceedings of EMNLP},
+  year      = {2020},
+  note      = {Justifies dense retrieval.}
+}
+
+@article{robertson2009bm25,
+  title   = {The Probabilistic Relevance Framework: {BM25} and Beyond},
+  author  = {Robertson, Stephen and Zaragoza, Hugo},
+  journal = {Foundations and Trends in Information Retrieval},
+  volume  = {3},
+  number  = {4},
+  pages   = {333--389},
+  year    = {2009},
+  note    = {Cite for the BM25 half of your hybrid retriever.}
+}
+
+@inproceedings{cormack2009rrf,
+  title     = {Reciprocal Rank Fusion Outperforms Condorcet and Individual
+               Rank Learning Methods},
+  author    = {Cormack, Gordon V. and Clarke, Charles L. A. and
+               B{\"u}ttcher, Stefan},
+  booktitle = {Proceedings of SIGIR},
+  pages     = {758--759},
+  year      = {2009},
+  note      = {This is where the 1/(60+rank) formula in retrieval.py
+               comes from. Cite it next to that code.}
+}
+
+@inproceedings{nogueira2019rerank,
+  title   = {Passage Re-ranking with {BERT}},
+  author  = {Nogueira, Rodrigo and Cho, Kyunghyun},
+  journal = {arXiv preprint arXiv:1901.04085},
+  year    = {2019},
+  note    = {Justifies the cross-encoder reranking stage.}
+}
+
+@inproceedings{chen2024densex,
+  title     = {Dense {X} Retrieval: What Retrieval Granularity Should We Use?},
+  author    = {Chen, Tong and Wang, Hongwei and Chen, Sihao and Yu, Wenhao and
+               Ma, Kaixin and Zhao, Xinran and Zhang, Hongming and Yu, Dong},
+  booktitle = {Proceedings of EMNLP},
+  year      = {2024},
+  note      = {Directly relevant: chunk granularity affects retrieval.
+               Good support for your slide-aware chunking argument.}
+}
+
+
+% ---------- EMBEDDINGS ----------
+
+@inproceedings{xiao2024cpack,
+  title     = {C-Pack: Packed Resources For General Chinese Embeddings},
+  author    = {Xiao, Shitao and Liu, Zheng and Zhang, Peitian and
+               Muennighoff, Niklas and Lian, Defu and Nie, Jian-Yun},
+  booktitle = {Proceedings of SIGIR},
+  year      = {2024},
+  note      = {The BGE family, including bge-small-en-v1.5.}
+}
+
+@article{wang2024multilinguale5,
+  title   = {Multilingual {E5} Text Embeddings: A Technical Report},
+  author  = {Wang, Liang and Yang, Nan and Huang, Xiaolong and Yang, Linjun and
+             Majumder, Rangan and Wei, Furu},
+  journal = {arXiv preprint arXiv:2402.05672},
+  year    = {2024},
+  note    = {multilingual-e5-small - the model behind your cross-lingual
+             retrieval. Cite it in your multilingual section.}
+}
+
+
+% ---------- SPEECH RECOGNITION ----------
+
+@inproceedings{radford2023whisper,
+  title     = {Robust Speech Recognition via Large-Scale Weak Supervision},
+  author    = {Radford, Alec and Kim, Jong Wook and Xu, Tao and
+               Brockman, Greg and McLeavey, Christine and Sutskever, Ilya},
+  booktitle = {Proceedings of the International Conference on Machine
+               Learning (ICML)},
+  year      = {2023}
+}
+
+% [VERIFIED - ISCA archive]
+@inproceedings{bhogale2023vistaar,
+  title     = {Vistaar: Diverse Benchmarks and Training Sets for Indian
+               Language {ASR}},
+  author    = {Bhogale, Kaushal S. and Sundaresan, Sai and Raman, Abhigyan and
+               Javed, Tahir and Khapra, Mitesh M. and Kumar, Pratyush},
+  booktitle = {Proceedings of Interspeech},
+  pages     = {4384--4388},
+  year      = {2023},
+  note      = {Essential for your accented-ASR argument. Also see AI4Bharat's
+               Svarah benchmark for Indian-accented ENGLISH specifically,
+               which is exactly your setting.}
+}
+
+
+% ---------- SLIDE / SHOT BOUNDARY DETECTION ----------
+
+@article{wang2004ssim,
+  title   = {Image Quality Assessment: From Error Visibility to Structural
+             Similarity},
+  author  = {Wang, Zhou and Bovik, Alan C. and Sheikh, Hamid R. and
+             Simoncelli, Eero P.},
+  journal = {IEEE Transactions on Image Processing},
+  volume  = {13},
+  number  = {4},
+  pages   = {600--612},
+  year    = {2004},
+  note    = {The SSIM metric your stage2_slides.py uses. Cite it there.}
+}
+
+
+% ---------- EVALUATION ----------
+
+@inproceedings{es2024ragas,
+  title     = {{RAGAS}: Automated Evaluation of Retrieval Augmented Generation},
+  author    = {Es, Shahul and James, Jithin and Espinosa-Anke, Luis and
+               Schockaert, Steven},
+  booktitle = {Proceedings of EACL: System Demonstrations},
+  year      = {2024},
+  note      = {Defines faithfulness, answer relevance, context relevance.
+               NOTE: say "RAGAS-style metrics, independently implemented"
+               unless you actually ran the ragas package.}
+}
+
+@inproceedings{saadfalcon2024ares,
+  title     = {{ARES}: An Automated Evaluation Framework for
+               Retrieval-Augmented Generation Systems},
+  author    = {Saad-Falcon, Jon and Khattab, Omar and Potts, Christopher and
+               Zaharia, Matei},
+  booktitle = {Proceedings of NAACL},
+  year      = {2024}
+}
+
+
+% ---------- ADVANCED RAG (for your future-work chapter) ----------
+
+@inproceedings{asai2024selfrag,
+  title     = {Self-{RAG}: Learning to Retrieve, Generate, and Critique
+               through Self-Reflection},
+  author    = {Asai, Akari and Wu, Zeqiu and Wang, Yizhong and
+               Sil, Avirup and Hajishirzi, Hannaneh},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2024}
+}
+
+@inproceedings{faysse2025colpali,
+  title     = {{ColPali}: Efficient Document Retrieval with Vision Language
+               Models},
+  author    = {Faysse, Manuel and Sibille, Hugues and Wu, Tony and
+               Omrani, Bilel and Viaud, Gautier and Hudelot, C{\'e}line and
+               Colombo, Pierre},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025},
+  note      = {OCR-free slide retrieval. Your future-work section.}
+}
+
+% --- added for LEAP-RAG: the redundancy term in leap_path.py descends from MMR.
+% Verify on Google Scholar / ACM DL before submission.
+@inproceedings{carbonell1998mmr,
+  author    = {Carbonell, Jaime and Goldstein, Jade},
+  title     = {The Use of {MMR}, Diversity-Based Reranking for Reordering Documents and Producing Summaries},
+  booktitle = {Proceedings of the 21st Annual International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  pages     = {335--336},
+  year      = {1998},
+  doi       = {10.1145/290941.291025}
+}
+
+% --- prior work for the prerequisite heuristic in leap_path.py (from ACL Anthology)
+@inproceedings{pan2017prerequisite,
+  author    = {Pan, Liangming and Li, Chengjiang and Li, Juanzi and Tang, Jie},
+  title     = {Prerequisite Relation Learning for Concepts in {MOOC}s},
+  booktitle = {Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  pages     = {1447--1456},
+  year      = {2017},
+  address   = {Vancouver, Canada},
+  publisher = {Association for Computational Linguistics},
+  doi       = {10.18653/v1/P17-1133}
+}

@@ -1,0 +1,46 @@
+# LEAP-RAG dependencies. Install the CPU torch wheel FIRST (setup.sh does this).
+
+# stage 0 - fetching lectures
+yt-dlp>=2024.1.1
+
+# stage 1 - speech to text
+faster-whisper>=1.0.3
+
+# stage 2 - slide detection
+opencv-python-headless>=4.9.0
+scikit-image>=0.22.0
+
+# stage 3 - embeddings + vector search
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+
+# stage 4 - the answering LLM
+groq>=0.11.0
+python-dotenv>=1.0.0
+
+numpy>=1.24.0
+
+# stage 8 - web app
+streamlit>=1.45.0
+
+# hybrid retrieval + reranking
+rank-bm25>=0.2.2
+requests>=2.32.0
+
+# stage 10 - lecture slide PDFs
+pdfplumber>=0.11.0
+
+# tests and evaluation charts
+pytest>=8.0
+matplotlib>=3.8
+
+# chat app: PDF export of conversations
+reportlab>=4.0
+
+# ffmpeg for people who don't have it installed (start.py uses it; no admin rights needed)
+imageio-ffmpeg>=0.5
+
+# the React web app's server (server.py)
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9

@@ -1,0 +1,532 @@
+{
+  "_readme": [
+    "LLM-DRAFTED questions - REVIEW BEFORE REPORTING RESULTS.",
+    "For each question: is it clear? Does the gold time range really answer it?",
+    "Fix or delete bad ones; paraphrase questions that copy the lecture's words.",
+    "For 'absent' questions, check the lecture really does not cover the topic.",
+    "When done, you may delete the _review fields. Report how many you changed."
+  ],
+  "index": "index_slide",
+  "questions": [
+    {
+      "type": "factual",
+      "question": "What is the video trying to cover about databases?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 0.36,
+      "gold_end": 16.24,
+      "reference_answer": "It condenses all the things that you need to know about databases and the most frequent questions that are asked generally around it in the interviews.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0000",
+      "_review": "check",
+      "id": "q001"
+    },
+    {
+      "type": "factual",
+      "question": "What is the main topic introduced in this video segment?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 32.12,
+      "gold_end": 60.04,
+      "reference_answer": "The segment introduces databases, specifically discussing the database management system.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0002",
+      "_review": "check",
+      "id": "q002"
+    },
+    {
+      "type": "factual",
+      "question": "What basic topics should I start with when learning about databases?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 139.38,
+      "gold_end": 167.76,
+      "reference_answer": "General questions that you might get started with are: what are databases, what is a database management system, what is SQL, and what are the differences between a database and a database management system.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0004",
+      "_review": "check",
+      "id": "q003"
+    },
+    {
+      "type": "factual",
+      "question": "What role does SQL play in the communication between a web server and a database?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 216.86,
+      "gold_end": 261.0,
+      "reference_answer": "The thing that goes on this wire can be an SQL, which is used when the server asks the database what to retrieve or save.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0006",
+      "_review": "check",
+      "id": "q004"
+    },
+    {
+      "type": "factual",
+      "question": "Why is it not enough to just store data in files instead of using a database?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 315.8,
+      "gold_end": 335.8,
+      "reference_answer": "Because files are local and there are many differences; a database management system handles many things that are not obvious, making data storage easier.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0008",
+      "_review": "check",
+      "id": "q005"
+    },
+    {
+      "type": "factual",
+      "question": "Why is a DBMS preferred over a file system when dealing with concurrent access and data redundancy?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 427.42,
+      "gold_end": 489.74,
+      "reference_answer": "A file system can have concurrency problems because if one program is reading a file, another might not be able to read it, and simultaneous reading and writing can corrupt the data. It also leads to data redundancy and inconsistency as different programmers create duplicate files. A DBMS handles concurrency well, minimizes data redundancy, and allows reliable querying, making it more suitable for production-grade servers.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0010",
+      "_review": "check",
+      "id": "q006"
+    },
+    {
+      "type": "factual",
+      "question": "How is data actually stored and accessed in a database, like with indexes versus table scans?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 538.78,
+      "gold_end": 564.14,
+      "reference_answer": "There are tons of interview questions about how things are actually stored, what indexes are, what table scans and index scans are, and how data is actually stored and manipulated.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0012",
+      "_review": "check",
+      "id": "q007"
+    },
+    {
+      "type": "factual",
+      "question": "What components make up a database and how does it retrieve the stored pages when needed?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 640.0,
+      "gold_end": 670.94,
+      "reference_answer": "A database is essentially a computer running software that handles queries. It uses a hard disk to store pages, and the software reads these pages on demand whenever required, with various optimizations built on top.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0014",
+      "_review": "check",
+      "id": "q008"
+    },
+    {
+      "type": "factual",
+      "question": "What should we do to efficiently find a row when we insert a new employee record that might have a smaller ID than the existing sorted data?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 693.82,
+      "gold_end": 731.76,
+      "reference_answer": "We should create a smaller data structure called an index that contains the employee ID (e.g., 101) and a pointer to where it is stored (page number and row number), so we can locate the row even if new rows are inserted out of order.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0016",
+      "_review": "check",
+      "id": "q009"
+    },
+    {
+      "type": "factual",
+      "question": "How does the system keep the employee IDs sorted on pages and make inserting or removing rows fast?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 760.44,
+      "gold_end": 797.22,
+      "reference_answer": "The pages are maintained using B‑trees, which keep the rows in sorted order and allow very fast insertions and removals.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0018",
+      "_review": "check",
+      "id": "q010"
+    },
+    {
+      "type": "factual",
+      "question": "How does using an index scan make retrieving rows faster?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 862.06,
+      "gold_end": 927.4,
+      "reference_answer": "An index scan lets you first look up the sorted index to find which page contains the desired rows (e.g., employee IDs 1‑4 are on page 333 with row ID 1000). You then fetch only that index page and the data page, reducing the number of disk I/Os. The trade‑off is the extra memory structure that must be maintained and updated as data changes.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0021",
+      "_review": "check",
+      "id": "q011"
+    },
+    {
+      "type": "factual",
+      "question": "What is database sharding and how is it different from regular partitioning?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1017.24,
+      "gold_end": 1065.7,
+      "reference_answer": "Sharding is like partitioning but the partitions are moved to different servers. In partitioning the tables stay within the same database management system, whereas sharding distributes those partitions across multiple databases on different servers, requiring you to decide which partition a query should go to.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0023",
+      "_review": "check",
+      "id": "q012"
+    },
+    {
+      "type": "factual",
+      "question": "What is an ER diagram and what does it represent in database design?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1152.5,
+      "gold_end": 1185.78,
+      "reference_answer": "An ER diagram is used to build a relation of the real‑world system you want to keep in a database, showing entities like students, courses, subjects, teachers and their attributes such as lecture ID, subject ID, and subject name.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0025",
+      "_review": "check",
+      "id": "q013"
+    },
+    {
+      "type": "factual",
+      "question": "What’s the difference between a primary key and a candidate key?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1215.08,
+      "gold_end": 1248.28,
+      "reference_answer": "A primary key is a unique column that cannot be null and each table can have only one. A candidate key is any column (or set of columns) that could serve as a primary key because it uniquely identifies each row, but only one candidate key is chosen to be the primary key.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0027",
+      "_review": "check",
+      "id": "q014"
+    },
+    {
+      "type": "factual",
+      "question": "What’s the difference between a composite key and a super key?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1280.46,
+      "gold_end": 1308.28,
+      "reference_answer": "A composite key is a unique key constraint that ensures a particular column (or set of columns) is unique, while a super key is one or more columns that can be used to uniquely identify a record and may include redundant extra columns.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0029",
+      "_review": "check",
+      "id": "q015"
+    },
+    {
+      "type": "factual",
+      "question": "What are the different types of anomalies that can happen in a badly designed database?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1376.72,
+      "gold_end": 1473.18,
+      "reference_answer": "The excerpt describes three anomalies: an update anomaly, where changing a student's address requires updating multiple rows; a delete anomaly, where deleting a student can also remove the only row that links a course number to its name, losing that information; and an insert anomaly, where adding a new course without any enrolled students makes it impossible to create a row for that course.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0031",
+      "_review": "check",
+      "id": "q016"
+    },
+    {
+      "type": "factual",
+      "question": "What does the first normal form require for each column in a table?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1509.08,
+      "gold_end": 1556.16,
+      "reference_answer": "In first normal form we try to say that every column will have a single value in a single row itself.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0033",
+      "_review": "check",
+      "id": "q017"
+    },
+    {
+      "type": "factual",
+      "question": "What tables are created when we normalize the original table?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1594.42,
+      "gold_end": 1614.92,
+      "reference_answer": "When we normalize the table it breaks down into three things: a student number table containing student information like Jones, Smith, Richard; a course numbers table; and a separate enrollment table that shows which student is enrolled in which course.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0035",
+      "_review": "check",
+      "id": "q018"
+    },
+    {
+      "type": "factual",
+      "question": "Why is it important to keep different objects in separate tables when normalizing a database?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1635.02,
+      "gold_end": 1661.72,
+      "reference_answer": "Now you can insert a new subject without even introducing a student in that. So all these problems got solved if you normalize the tables properly. ...different objects should be kept in different tables... that is what second normal form and first normal form is.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0037",
+      "_review": "check",
+      "id": "q019"
+    },
+    {
+      "type": "factual",
+      "question": "What should I study about database transactions for interview preparation?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1714.52,
+      "gold_end": 1790.9,
+      "reference_answer": "You should read about ACID properties, recovery states of transactions, dirty reads, the problems that can occur with transactions, and the critical section problem, as these are important concepts often asked in interviews.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0039",
+      "_review": "check",
+      "id": "q020"
+    },
+    {
+      "type": "multihop",
+      "question": "How does the index structure mentioned in excerpt A use B‑trees, as described in excerpt B, to keep employee IDs sorted and support fast insertions and deletions?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          693.82,
+          731.76
+        ],
+        [
+          760.44,
+          797.22
+        ]
+      ],
+      "reference_answer": "In excerpt A the lecturer says we create a smaller data structure called an index that stores just the employee ID (e.g., 101) and a pointer to the page and row where the full record lives. Excerpt B explains that the pages that hold these index entries are kept in sorted order by using a B‑tree. The B‑tree organizes the index entries (the employee IDs) so that they remain sorted, and because B‑trees support logarithmic‑time insertions and deletions, adding a new employee ID or removing one can be done quickly while preserving the sorted order. Thus, the index from A is implemented as a B‑tree as described in B, giving us sorted employee IDs and fast updates.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0016 + most_important_dbms_interview_questions_in_just_30__0018",
+      "_review": "check",
+      "id": "q021"
+    },
+    {
+      "type": "multihop",
+      "question": "In your own words, explain how a relational database management system (RDBMS) uses tables with keys and attributes to store data, and how that data is actually accessed and managed on the computer’s hardware according to the lecture.",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          489.74,
+          538.78
+        ],
+        [
+          640.0,
+          670.94
+        ]
+      ],
+      "reference_answer": "A relational database management system stores data in tables that consist of rows (tuples) and columns (attributes). Each table has keys, such as primary keys, that uniquely identify each row, and other properties like degree (number of columns), cardinality (number of rows), and domain (allowed values for a column). The RDBMS software runs on a computer and reads the stored data from the hard‑disk where the database pages are saved. When a query is issued, the software fetches the required pages from disk on demand, using the table structure and keys to locate the needed records, and then applies various optimizations to return the result efficiently.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0011 + most_important_dbms_interview_questions_in_just_30__0014",
+      "_review": "check",
+      "id": "q022"
+    },
+    {
+      "type": "multihop",
+      "question": "How does using a database improve security and recovery compared to storing data in a simple file, and what internal components of the database enable it to process queries efficiently?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          335.8,
+          427.42
+        ],
+        [
+          640.0,
+          670.94
+        ]
+      ],
+      "reference_answer": "A database adds security by allowing the creation of security levels and granting specific access rights to different users, which isn’t possible with a single file that anyone can read or tamper with. It also provides recovery mechanisms that can restore corrupted or lost data, unlike a plain file that is lost if the computer crashes. Internally, the database runs on a computer that hosts the database software, which reads and writes pages stored on a hard disk on demand. This software, together with various optimizations, handles queries by loading the needed pages from disk and processing them efficiently.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0009 + most_important_dbms_interview_questions_in_just_30__0014",
+      "_review": "check",
+      "id": "q023"
+    },
+    {
+      "type": "multihop",
+      "question": "According to the lecture, why might someone choose a relational database over simply storing data in files, and what are the key components of a relational database that support this choice?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          315.8,
+          335.8
+        ],
+        [
+          489.74,
+          538.78
+        ]
+      ],
+      "reference_answer": "The lecturer explains that while you can store data in files, files are local and lack many of the features that a database management system provides, such as easier data manipulation, querying, and integrity enforcement. Relational databases organize data into tables (rows and columns) with concepts like primary keys to uniquely identify records, degrees (number of columns), cardinality (number of rows), and domains (allowed values for a column). These structures and constraints make it simpler to manage, retrieve, and maintain data compared to plain files.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0008 + most_important_dbms_interview_questions_in_just_30__0011",
+      "_review": "check",
+      "id": "q024"
+    },
+    {
+      "type": "multihop",
+      "question": "Why do we need primary keys in a database, and how does this relate to the basic concepts of databases and database management systems discussed earlier in the lecture?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          139.38,
+          167.76
+        ],
+        [
+          1556.16,
+          1594.42
+        ]
+      ],
+      "reference_answer": "The lecture first introduced the basic ideas of databases, database management systems (DBMS), and SQL, emphasizing that understanding what a database is and how it is managed is fundamental. Later, it explained that primary keys are single‑column identifiers that are not functionally dependent on any other data. By assigning a unique member ID (or similar) as a primary key, we can create clear relationships between tables (e.g., linking a member’s name, address, and rental history) and avoid redundancy. Thus, primary keys are a core tool within a DBMS for organizing data efficiently and enforcing the relational structure that underlies the basic concepts of databases introduced at the start of the lecture.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0004 + most_important_dbms_interview_questions_in_just_30__0034",
+      "_review": "check",
+      "id": "q025"
+    },
+    {
+      "type": "multihop",
+      "question": "In the lecture, how are employee rows organized in memory pages and what mechanism ensures that the rows within those pages remain sorted for fast insertions and deletions?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          564.14,
+          640.0
+        ],
+        [
+          760.44,
+          797.22
+        ]
+      ],
+      "reference_answer": "The lecture explains that employee rows are stored in fixed‑size memory pages, each page holding a set number of rows (e.g., three rows per page). These pages are retrieved from memory when needed. To keep the rows within the pages in a sorted order and allow fast insertions and deletions, the system uses a B‑tree structure to maintain the sorted order of the row IDs across the pages.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0013 + most_important_dbms_interview_questions_in_just_30__0018",
+      "_review": "check",
+      "id": "q026"
+    },
+    {
+      "type": "multihop",
+      "question": "Why does the lecturer suggest watching the short 30‑minute overview before diving into details like primary keys and candidate keys?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          16.24,
+          32.12
+        ],
+        [
+          1215.08,
+          1248.28
+        ]
+      ],
+      "reference_answer": "The lecturer recommends starting with the short, crisp 30‑minute overview because it gives a quick gist of database concepts, even for beginners, and includes links for further reading. This foundation prepares you to understand more specific topics later, such as the differences between primary keys and candidate keys that are explained in the later part of the lecture.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0001 + most_important_dbms_interview_questions_in_just_30__0027",
+      "_review": "check",
+      "id": "q027"
+    },
+    {
+      "type": "multihop",
+      "question": "Why is it not sufficient to just store data in files as mentioned in the first excerpt, and why do we need a database with SQL queries as described in the second excerpt?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          315.8,
+          335.8
+        ],
+        [
+          1661.72,
+          1714.52
+        ]
+      ],
+      "reference_answer": "The first excerpt explains that while you can store data in files, files are local and lack many features that a database management system provides, such as efficient querying, indexing, and handling of concurrent access. The second excerpt describes SQL, the language used to interact with databases, which lets you select specific columns, filter rows with conditions, and order results. Together, these points show that databases offer structured, queryable storage and powerful retrieval capabilities that simple file storage cannot match.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0008 + most_important_dbms_interview_questions_in_just_30__0038",
+      "_review": "check",
+      "id": "q028"
+    },
+    {
+      "type": "multihop",
+      "question": "Why does the lecturer emphasize both the overall importance of database interview preparation and the specific details of how rows are stored in pages?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          0.36,
+          16.24
+        ],
+        [
+          731.76,
+          759.52
+        ]
+      ],
+      "reference_answer": "The lecturer first explains that the video condenses everything you need to know for database interview questions, highlighting the overall importance of being prepared for internships and placements. Then, by describing how a row (e.g., row number two 107) is stored in a specific page with pointers, he gives a concrete example of the kind of low‑level storage details that interviewers often ask about. Together, these points show that mastering both the big‑picture interview strategy and the technical specifics of data storage is essential for succeeding in database interviews.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0000 + most_important_dbms_interview_questions_in_just_30__0017",
+      "_review": "check",
+      "id": "q029"
+    },
+    {
+      "type": "multihop",
+      "question": "In your own words, what is a database management system and how does it make data sharing, security, and recovery better than just using a single file?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          167.76,
+          216.86
+        ],
+        [
+          335.8,
+          427.42
+        ]
+      ],
+      "reference_answer": "A database is just a systematic collection of data, while a database management system (DBMS) sits on top of that collection to store the data efficiently, organize it, build indexes, and allow queries using a language like SQL. Compared to a single file, a DBMS lets multiple servers access the data, works with any file format, and provides security levels so only certain users can see or modify data. It also includes recovery mechanisms that can restore data if files are deleted, corrupted, or a system crashes, which a single local file cannot reliably do.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0005 + most_important_dbms_interview_questions_in_just_30__0009",
+      "_review": "check",
+      "id": "q030"
+    },
+    {
+      "type": "absent",
+      "question": "What is the difference between ACID and BASE properties in database systems?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q031"
+    },
+    {
+      "type": "absent",
+      "question": "How do transaction isolation levels like READ UNCOMMITTED, READ COMMITTED, REPEATABLE READ, and SERIALIZABLE affect concurrency?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q032"
+    },
+    {
+      "type": "absent",
+      "question": "What are the main concepts behind NoSQL databases and when should they be used instead of relational databases?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q033"
+    },
+    {
+      "type": "absent",
+      "question": "How does the CAP theorem apply to distributed database systems?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q034"
+    },
+    {
+      "type": "absent",
+      "question": "What are common strategies for database backup and recovery, and how do point-in-time restores work?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q035"
+    },
+    {
+      "type": "absent",
+      "question": "Can you explain the differences between OLTP and OLAP systems and their typical use cases?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q036"
+    },
+    {
+      "type": "absent",
+      "question": "What is a data warehouse and how does it differ from a traditional operational database?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q037"
+    },
+    {
+      "type": "absent",
+      "question": "How do graph databases model relationships and what are typical query languages used with them?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q038"
+    },
+    {
+      "type": "absent",
+      "question": "What are materialized views and how are they maintained in a database?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q039"
+    },
+    {
+      "type": "absent",
+      "question": "How does a query optimizer choose between different execution plans, and what role do cost models play?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q040"
+    }
+  ]
+}

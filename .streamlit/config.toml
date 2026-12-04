@@ -1,0 +1,17 @@
+# Applies to both apps (chat_app.py and app.py) when started from this folder.
+[theme]
+primaryColor = "#1F3A5F"              # ink blue: buttons, focus
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF2F7"  # sidebar, inputs
+textColor = "#1B1F24"
+font = "sans serif"
+
+[server]
+fileWatcherType = "none"              # no auto-reload scan of installed libraries (quieter, faster)
+maxUploadSize = 2000                  # MB - lecture videos are large
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"              # no developer "Deploy" button for students

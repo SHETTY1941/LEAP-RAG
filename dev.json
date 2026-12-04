@@ -1,0 +1,164 @@
+{
+  "_readme": [
+    "split of questions.json with seed 13, dev fraction 0.3, stratified by type",
+    "DEV split - tune on this"
+  ],
+  "questions": [
+    {
+      "type": "absent",
+      "question": "How does the CAP theorem apply to distributed database systems?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q034"
+    },
+    {
+      "type": "absent",
+      "question": "What is the difference between ACID and BASE properties in database systems?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q031"
+    },
+    {
+      "type": "absent",
+      "question": "How do graph databases model relationships and what are typical query languages used with them?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": null,
+      "gold_end": null,
+      "reference_answer": "",
+      "_source": "llm-draft (absent)",
+      "_review": "check that the lecture really does NOT cover this",
+      "id": "q038"
+    },
+    {
+      "type": "factual",
+      "question": "Why is a DBMS preferred over a file system when dealing with concurrent access and data redundancy?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 427.42,
+      "gold_end": 489.74,
+      "reference_answer": "A file system can have concurrency problems because if one program is reading a file, another might not be able to read it, and simultaneous reading and writing can corrupt the data. It also leads to data redundancy and inconsistency as different programmers create duplicate files. A DBMS handles concurrency well, minimizes data redundancy, and allows reliable querying, making it more suitable for production-grade servers.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0010",
+      "_review": "check",
+      "id": "q006"
+    },
+    {
+      "type": "factual",
+      "question": "What is the main topic introduced in this video segment?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 32.12,
+      "gold_end": 60.04,
+      "reference_answer": "The segment introduces databases, specifically discussing the database management system.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0002",
+      "_review": "check",
+      "id": "q002"
+    },
+    {
+      "type": "factual",
+      "question": "What’s the difference between a primary key and a candidate key?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 1215.08,
+      "gold_end": 1248.28,
+      "reference_answer": "A primary key is a unique column that cannot be null and each table can have only one. A candidate key is any column (or set of columns) that could serve as a primary key because it uniquely identifies each row, but only one candidate key is chosen to be the primary key.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0027",
+      "_review": "check",
+      "id": "q014"
+    },
+    {
+      "type": "factual",
+      "question": "What should we do to efficiently find a row when we insert a new employee record that might have a smaller ID than the existing sorted data?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 693.82,
+      "gold_end": 731.76,
+      "reference_answer": "We should create a smaller data structure called an index that contains the employee ID (e.g., 101) and a pointer to where it is stored (page number and row number), so we can locate the row even if new rows are inserted out of order.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0016",
+      "_review": "check",
+      "id": "q009"
+    },
+    {
+      "type": "factual",
+      "question": "What role does SQL play in the communication between a web server and a database?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 216.86,
+      "gold_end": 261.0,
+      "reference_answer": "The thing that goes on this wire can be an SQL, which is used when the server asks the database what to retrieve or save.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0006",
+      "_review": "check",
+      "id": "q004"
+    },
+    {
+      "type": "factual",
+      "question": "What components make up a database and how does it retrieve the stored pages when needed?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_start": 640.0,
+      "gold_end": 670.94,
+      "reference_answer": "A database is essentially a computer running software that handles queries. It uses a hard disk to store pages, and the software reads these pages on demand whenever required, with various optimizations built on top.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0014",
+      "_review": "check",
+      "id": "q008"
+    },
+    {
+      "type": "multihop",
+      "question": "How does the index structure mentioned in excerpt A use B‑trees, as described in excerpt B, to keep employee IDs sorted and support fast insertions and deletions?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          693.82,
+          731.76
+        ],
+        [
+          760.44,
+          797.22
+        ]
+      ],
+      "reference_answer": "In excerpt A the lecturer says we create a smaller data structure called an index that stores just the employee ID (e.g., 101) and a pointer to the page and row where the full record lives. Excerpt B explains that the pages that hold these index entries are kept in sorted order by using a B‑tree. The B‑tree organizes the index entries (the employee IDs) so that they remain sorted, and because B‑trees support logarithmic‑time insertions and deletions, adding a new employee ID or removing one can be done quickly while preserving the sorted order. Thus, the index from A is implemented as a B‑tree as described in B, giving us sorted employee IDs and fast updates.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0016 + most_important_dbms_interview_questions_in_just_30__0018",
+      "_review": "check",
+      "id": "q021"
+    },
+    {
+      "type": "multihop",
+      "question": "In your own words, explain how a relational database management system (RDBMS) uses tables with keys and attributes to store data, and how that data is actually accessed and managed on the computer’s hardware according to the lecture.",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          489.74,
+          538.78
+        ],
+        [
+          640.0,
+          670.94
+        ]
+      ],
+      "reference_answer": "A relational database management system stores data in tables that consist of rows (tuples) and columns (attributes). Each table has keys, such as primary keys, that uniquely identify each row, and other properties like degree (number of columns), cardinality (number of rows), and domain (allowed values for a column). The RDBMS software runs on a computer and reads the stored data from the hard‑disk where the database pages are saved. When a query is issued, the software fetches the required pages from disk on demand, using the table structure and keys to locate the needed records, and then applies various optimizations to return the result efficiently.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0011 + most_important_dbms_interview_questions_in_just_30__0014",
+      "_review": "check",
+      "id": "q022"
+    },
+    {
+      "type": "multihop",
+      "question": "How does using a database improve security and recovery compared to storing data in a simple file, and what internal components of the database enable it to process queries efficiently?",
+      "video_id": "most_important_dbms_interview_questions_in_just_30",
+      "gold_spans": [
+        [
+          335.8,
+          427.42
+        ],
+        [
+          640.0,
+          670.94
+        ]
+      ],
+      "reference_answer": "A database adds security by allowing the creation of security levels and granting specific access rights to different users, which isn’t possible with a single file that anyone can read or tamper with. It also provides recovery mechanisms that can restore corrupted or lost data, unlike a plain file that is lost if the computer crashes. Internally, the database runs on a computer that hosts the database software, which reads and writes pages stored on a hard disk on demand. This software, together with various optimizations, handles queries by loading the needed pages from disk and processing them efficiently.",
+      "_source": "llm-draft from most_important_dbms_interview_questions_in_just_30__0009 + most_important_dbms_interview_questions_in_just_30__0014",
+      "_review": "check",
+      "id": "q023"
+    }
+  ]
+}
